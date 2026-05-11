@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #05050a;
+  color: #f3f0ff;
+  overflow: hidden;
+}
+
+/* 🌌 STAR CANVAS */
+#stars {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  opacity: 0.9;
+}
+
+/* 🎬 INTRO (elite film fade style) */
+.intro {
+  position: fixed;
+  inset: 0;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.intro-inner {
+  text-align: center;
+  animation: fadeIn 2s ease;
+}
+
+.subtitle {
+  opacity: 0;
+  animation: fadeUp 2s ease forwards;
+  color: #bca7ff;
+  font-size: 14px;
+}
+
+.title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 34px;
+  margin-top: 10px;
+  color: #e2c6ff;
+  animation: fadeUp 2.5s ease forwards;
+}
+
+button {
+  margin-top: 25px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg,#d9b3ff,#a98bff);
+  cursor: pointer;
+  opacity: 0;
+  animation: fadeUp 3s ease forwards;
+}
+
+/* 🌸 MAIN */
+.hidden { display: none; }
+
+h1 {
+  text-align: center;
+  margin-top: 60px;
+  font-size: 40px;
+  font-family: 'Cormorant Garamond', serif;
+  color: #e2c6ff;
+}
+
+.intro-text {
+  text-align: center;
+  opacity: 0.7;
+}
+
+/* 🌸 GARDEN (controlled depth) */
+.garden {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  max-width: 420px;
+  margin: auto;
+  padding-bottom: 80px;
+}
+
+/* 🌸 MEMORY OBJECTS (NOT BUTTONS) */
+.flower {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 18px;
+  text-align: center;
+  cursor: pointer;
+
+  backdrop-filter: blur(14px);
+
+  animation: float 6s ease-in-out infinite;
+  transition: 0.3s ease;
+}
+
+.flower:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(200,160,255,0.2);
+}
+
+/* 💌 POPUP (stillness-focused) */
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.5s ease;
+}
+
+.popup.show {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.popup-content {
+  background: rgba(25,25,45,0.7);
+  backdrop-filter: blur(22px);
+  padding: 28px;
+  border-radius: 18px;
+  max-width: 380px;
+  text-align: center;
+}
+
+.popup-content p {
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+/* 🌌 ANIMATIONS */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}

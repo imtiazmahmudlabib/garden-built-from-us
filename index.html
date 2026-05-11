@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Garden Built From Us</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🌌 BACKGROUND -->
+<canvas id="stars"></canvas>
+
+<audio id="ambient" loop>
+  <source src="assets/music/wind.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 🎬 INTRO -->
+<div id="intro" class="intro">
+  <div class="intro-inner">
+    <div class="subtitle">Some things don’t begin…</div>
+    <div class="title">A Garden Built From Us</div>
+    <button onclick="enter()">Enter</button>
+  </div>
+</div>
+
+<!-- 🌸 APP -->
+<div id="app" class="hidden">
+
+  <h1>🌸 A Garden Built From Us</h1>
+  <p class="intro-text">This garden exists because you stayed.</p>
+
+  <div class="garden">
+
+    <div class="flower" onclick="openFlower(0)">🌹 Rose</div>
+    <div class="flower" onclick="openFlower(1)">🌻 Sunflower</div>
+    <div class="flower" onclick="openFlower(2)">🌿 Lavender</div>
+    <div class="flower" onclick="openFlower(3)">🌷 Tulip</div>
+    <div class="flower" onclick="openFlower(4)">🌼 Daisy</div>
+    <div class="flower" onclick="openFlower(5)">🌺 Orchid</div>
+    <div class="flower" onclick="openFlower(6)">🤍 Baby’s Breath</div>
+    <div class="flower" onclick="openFlower(7)">💙 Blue Rose</div>
+
+  </div>
+
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <p id="text"></p>
+      <button onclick="closePopup()">close</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
