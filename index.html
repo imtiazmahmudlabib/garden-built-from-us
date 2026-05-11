@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Garden Built From Us</title>
+<meta name="description" content="A quiet emotional space built from memories, flowers, and everything that stayed.">
+
+<!-- Open Graph (WhatsApp / Facebook preview) -->
+<meta property="og:title" content="A Garden Built From Us">
+<meta property="og:description" content="This garden exists because you stayed.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader" class="loader">
+  <div class="loader-text">Entering the garden…</div>
+</div>
+    
+    <div id="entryScreen" class="entry">
+  <h2>🌙 A Garden Built From Us</h2>
+  <button onclick="enterGarden()">Enter</button>
+</div>
+
+<h1>🌸 A Garden Built From Us</h1>
+<p class="intro">This garden exists because you stayed.</p>
+
+<div class="garden">
+
+  <div class="flower" onclick="openFlower(0)">🌹 Rose</div>
+  <div class="flower" onclick="openFlower(1)">🌻 Sunflower</div>
+  <div class="flower" onclick="openFlower(2)">🌿 Lavender</div>
+  <div class="flower" onclick="openFlower(3)">🌷 Tulip</div>
+  <div class="flower" onclick="openFlower(4)">🌼 Daisy</div>
+  <div class="flower" onclick="openFlower(5)">🌺 Orchid</div>
+  <div class="flower" onclick="openFlower(6)">🤍 Baby’s Breath</div>
+  <div class="flower" onclick="openFlower(7)">💙 Blue Rose</div>
+
+</div>
+<audio id="windSound" loop>
+  <source src="assets/music/wind.mp3" type="audio/mpeg">
+</audio>
+
+<div class="popup" id="popup">
+  <div class="popup-content">
+    <p id="text"></p>
+    <button onclick="closePopup()">close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
